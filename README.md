@@ -9,7 +9,8 @@
 </div>
 
 ## Лабораторные работы:
-1. [Лаборатория с Wazuh](https://github.com/AkagisWhiteComet/Wazuh-Lab)
-2. [Лаборатория pfSense](https://github.com/AkagisWhiteComet/pfSense-Lab)
+- [Alert practice](https://saturndust33.github.io/AxisSecLab/)
+- [Лаборатория с Wazuh](https://github.com/AkagisWhiteComet/Wazuh-Lab)
+- [Лаборатория pfSense](https://github.com/AkagisWhiteComet/pfSense-Lab)
 
 Также здесь загружен pdf-файл, в котором я описал небольшое расследование в Wazuh (делал его на английском языке).
